@@ -10,7 +10,7 @@
   ],
   "license": "ISC",
   "author": "João Victor Ramires Guimarães Brito",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.ts",
   "scripts": {
     "dev": "node --inspect --watch src/index.ts",
