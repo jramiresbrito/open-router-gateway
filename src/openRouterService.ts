@@ -10,7 +10,7 @@ export class OpenRouterService {
   private client: OpenRouter
   private configuration: ModelConfig
 
-  constructor(configOverride: ModelConfig) {
+  constructor(configOverride?: ModelConfig) {
     this.configuration = configOverride ?? config
 
     this.client = new OpenRouter({
