@@ -13,10 +13,11 @@
   "type": "module",
   "main": "index.ts",
   "scripts": {
-    "dev": "node --inspect --watch src/index.ts",
+    "dev": "node --env-file .env --inspect --watch src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "@openrouter/sdk": "^0.10.2",
     "@types/node": "^25.5.0",
     "fastify": "^5.8.4"
   }

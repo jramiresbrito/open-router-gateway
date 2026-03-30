@@ -1,6 +1,9 @@
 import { createServer } from './server.ts'
+import { config } from './config.ts'
+import { OpenRouterService } from './openRouterService.ts'
 
-const app = createServer()
+const routerService = new OpenRouterService(config)
+const app = createServer(routerService)
 
 await app.listen({ port: 3000, host: 'localhost' })
 
@@ -9,7 +12,7 @@ app
     method: 'POST',
     url: '/chat',
     body: {
-      question: 'Hello world',
+      question: 'Hello, tell me how Open Router calculates the cheapest model price',
     },
   })
   .then((response) => {
